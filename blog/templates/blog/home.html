@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Django Blog</title>
+</head>
+<body>
+    <h1>my blog</h1>
+    {%  for post in posts  %}
+    <h2>{{ post.tittle }}</h2>
+    <p>{{ post.content }}</p>
+    <small>{{ post.created_at }}</small>
+    {% endfor %}
+    
+</body>
+</html>
